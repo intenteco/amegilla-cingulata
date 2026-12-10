@@ -1,0 +1,21 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/amegilla-cingulata> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Amegilla cingulata" ;
+    dwc:vernacularName "Blue-banded bee" ;
+    dwc:family "Apidae" ;
+    dwc:order "Hymenoptera" ;
+    ecopunk:adultBodyLengthM "0.012"^^xsd:double ;
+    ecopunk:adultMassKg "8e-05"^^xsd:double ;
+    ecopunk:bodyPlan "hexapod" ;
+    ecopunk:note "blue-black with pale facial pile and four metallic blue metasomal bands. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
+
+<https://ecopunk.org/entity/taxa/amegilla-cingulata> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/amegilla-cingulata#trigger_buzz_pollination> ,
+    <https://ecopunk.org/entity/taxa/amegilla-cingulata#trigger_myrmecochory_seed_carry> ,
+    <https://ecopunk.org/entity/taxa/amegilla-cingulata#trigger_eucalypt_canopy_alighting> ,
+    <https://ecopunk.org/entity/taxa/amegilla-cingulata#trigger_nonviolent_alert_retreat> .
+<https://ecopunk.org/entity/taxa/amegilla-cingulata> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/amegilla-cingulata#socket_tarsus_ground> ,
+    <https://ecopunk.org/entity/taxa/amegilla-cingulata#socket_mandible_carry> ,
+    <https://ecopunk.org/entity/taxa/amegilla-cingulata#socket_perch> .
