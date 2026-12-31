@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/amegilla-cingulata",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/amegilla-cingulata",
   "slug": "amegilla-cingulata",
   "title": "Blue-banded bee (Amegilla cingulata)",
   "source_repo": "eco-intent",

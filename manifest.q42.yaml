@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/amegilla-cingulata"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/amegilla-cingulata"
 "@type": "HypermediaAssetManifest"
 name: "amegilla-cingulata"
 slug: "amegilla-cingulata"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:4221325ded48ef09fc579216ed32f591e5a1a8b16c3de4ea1809dbb377360db5"
   pre_upgrade_sha256: "4221325ded48ef09fc579216ed32f591e5a1a8b16c3de4ea1809dbb377360db5"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0044, 0.0, -0.0091]
+  aabb_max_m: [0.0044, 0.0183, 0.0068]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 125184,
-    "path": "\\\\?\\C:\\github\\eco-intent\\amegilla-cingulata\\dist\\amegilla-cingulata.10d",
+    "path": "\\/?/<workspace>/eco-intent/amegilla-cingulata/dist/amegilla-cingulata.10d",
     "sha256": "5dda0ee280d4d1bd907349461c05ee3406b07ea879d4486adde564f07ea6b6a6"
   },
   "textures": {
