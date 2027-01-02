@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1091712,
-    "path": "\\\\?\\C:\\github\\eco-intent\\amegilla-cingulata\\dist\\amegilla-cingulata-pbr.10d",
+    "path": "amegilla-cingulata/dist/amegilla-cingulata-pbr.10d",
     "sha256": "9c60faa26d35aaf34324b8905680620fd657f2098ebfa08edd4d9b35473ee46c"
   },
   "textures": {
     "asset_key": "outputs/amegilla-cingulata-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\amegilla-cingulata\\dist\\amegilla-cingulata.hmc",
+    "hmc_path": "amegilla-cingulata/dist/amegilla-cingulata.hmc",
     "hmc_sha256": "479ffe70c24c0be1f1a76e6a7039546d4c43fff6c6137fbb53efd539c2e9fe41",
     "requested": 0,
     "resident": 0
